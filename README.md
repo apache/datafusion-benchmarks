@@ -19,6 +19,16 @@
 
 # Apache DataFusion Benchmarks
 
+> [!WARNING]
+> **This repository is being archived** and will become read-only. See
+> [#34](https://github.com/apache/datafusion-benchmarks/issues/34) for the proposal and discussion.
+>
+> - TPC-H and TPC-DS data can be generated with
+>   [`tpcgen-cli`](https://github.com/datafusion-contrib/tpcgen-rs) instead of being downloaded from this repository.
+> - Projects that depend on this repository (DataFusion, Comet and Ballista) are tracked in #34.
+> - Cloning is slow because the history contains about 800 MB of Parquet data. If you still need a copy, use
+>   `git clone --depth 1` or `git clone --filter=blob:none`.
+
 ## Overview
 
 This repository is intended as a central resource for documentation and scripts for running queries derived from the
